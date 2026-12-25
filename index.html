@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rajasthan Solar and Properties</title>
+<meta name="claude:search" content="A website for a solar and real estate business. Visitors browse property cards, read about rooftop solar and send a site visit enquiry on WhatsApp. Dark green and gold hero with a white property grid.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Manrope:wght@400;600&family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#17332a;--gold:#cda252;--bg:#f4f6f5;--card:#fff;--ink:#16211d;--mute:#5d6b65;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#101a16;--card:#1a2822;--ink:#eef3f0;--mute:#a7b6af;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#101a16;--card:#1a2822;--ink:#eef3f0;--mute:#a7b6af;color-scheme:dark}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+h1,h2,.brand{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,92%);margin:auto}
+.hero{color:#f5f3ec;background:linear-gradient(rgba(23,51,42,.35),#1a251f 92%),radial-gradient(circle at 80% 18%,#b98f45,transparent 32%),linear-gradient(#46654f,#1d3a2e)}
+nav{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;padding:18px 0;font-size:.9rem}
+nav .links{display:flex;flex-wrap:wrap;gap:22px}
+.brand{font-family:'Great Vibes',cursive;font-size:clamp(1.35rem,5.5vw,2.1rem);font-weight:400;white-space:nowrap}.brand span{color:var(--gold)}
+.btn{display:inline-block;padding:13px 28px;border-radius:40px;border:1px solid #ffffff55;font:600 .95rem Manrope,sans-serif;cursor:pointer;background:transparent;color:inherit}
+.gold{background:linear-gradient(90deg,#c59545,#dcc08a);border-color:transparent;color:#1b241f}
+.intro{padding:90px 0 50px}
+h1{font-size:clamp(2.6rem,6.5vw,5.4rem);max-width:13em}h1 em{color:var(--gold);font-style:normal}
+.intro p{max-width:34em;margin:24px 0 34px;font-size:1.1rem;opacity:.9}
+.row{display:flex;flex-wrap:wrap;gap:14px}
+section{padding:72px 0}h2{font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--card);border-radius:14px;padding:8px;box-shadow:0 1px 6px #0001}
+.pic{height:170px;border-radius:10px;position:relative;background-size:cover;background-position:center}
+.pic span{position:absolute;left:8px;bottom:8px;background:#fff;color:#16211d;border-radius:20px;padding:2px 10px;font-size:.75rem}
+.card div.t{display:flex;justify-content:space-between;gap:8px;padding:10px 6px 2px;font-weight:600}
+.card p{padding:0 6px 8px;color:var(--mute);font-size:.82rem}
+.solar{background:var(--g);color:#f5f3ec}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+h3{color:var(--gold);margin-bottom:4px;font-size:1.05rem}
+form{display:grid;gap:12px;max-width:520px}
+input,select,textarea{font:inherit;padding:12px;border-radius:10px;border:1px solid #8886;background:var(--card);color:var(--ink)}
+footer{padding:28px 0;color:var(--mute);font-size:.9rem}
+.wa{position:fixed;right:18px;bottom:0;margin-bottom:calc(18px + env(safe-area-inset-bottom,0px));background:#25d366;color:#072b14;border-radius:30px;padding:12px 18px;font-weight:600}
+.menu{display:none;background:none;border:1px solid #ffffff55;border-radius:10px;color:inherit;font-size:1.3rem;padding:4px 12px;cursor:pointer}
+@media(max-width:760px){nav{column-gap:10px}.menu{display:block}nav .links{display:none;order:3;width:100%;flex-direction:column;gap:0;background:#13291f;border-radius:12px;padding:6px 16px}nav .links.open{display:flex}nav .links a{padding:10px 0}nav>.btn{display:none}}
+/* premium layer */
+:root{--g:#0b1f18;--gold:#c8a866}
+.hero{min-height:100vh;background:linear-gradient(90deg,#07160ff2 25%,#07160f99),url('hero.jpg') center/cover,radial-gradient(ellipse at 85% 15%,#a9854255,transparent 55%),linear-gradient(160deg,#173a2c,#07140f)}
+nav{border-bottom:1px solid #c8a86655;padding:22px 0}nav .links a:hover,nav .links a:focus-visible{color:var(--gold)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500}
+h1{font-size:clamp(3rem,7.5vw,6.4rem);line-height:1.02;max-width:11em}h1 em{font-style:italic}
+h2{font-size:clamp(2.3rem,4.5vw,3.5rem);text-align:center;margin-bottom:44px}
+h2::after{content:"";display:block;width:70px;height:1px;background:var(--gold);margin:14px auto 0}
+h3{font-size:1.6rem}
+.intro{padding:14vh 0 80px}.intro p{font-size:1.2rem}
+section{padding:110px 0}
+.btn{border-radius:2px;border-color:var(--gold);padding:14px 32px;transition:filter .2s}.btn:hover{filter:brightness(1.15)}
+.gold{background:linear-gradient(110deg,#a8853f,#ead7a0 50%,#b08d48);color:#10180f}
+.card{border-radius:2px;border:1px solid #c8a86655;padding:10px;box-shadow:0 18px 40px #0b1f181a}
+.pic{height:230px;border-radius:0}.pic span{border-radius:2px}
+.card div.t{font:600 1.4rem 'Cormorant Garamond',Georgia,serif;padding-top:14px}
+.grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px}
+.solar{text-align:center}.cols>div{border-top:1px solid #c8a86688;padding-top:22px;text-align:center}
+#about p{margin:auto;text-align:center;font:500 1.6rem/1.5 'Cormorant Garamond',Georgia,serif}
+form{margin:auto}input,select,textarea{border-radius:2px;border-color:#c8a86688}
+footer{border-top:1px solid #c8a86655;text-align:center}
+@media(max-width:760px){section{padding:72px 0}.hero{min-height:0}.intro{padding:56px 0 64px}.grid{grid-template-columns:1fr}nav .links{background:#0b1f18}}
+/* white and gold */
+:root:root:root{--g:#fff;--gold:#8f6d24;--bg:#fff;--card:#fff;--ink:#27231b;--mute:#6b655a;color-scheme:light}
+.hero{color:#27231b;background:linear-gradient(90deg,#fffffff5 30%,#ffffff99),url('hero.jpg') center/cover,radial-gradient(ellipse at 85% 15%,#e6cf9366,transparent 55%),linear-gradient(160deg,#fff,#f8f1e1)}
+.solar{background:#fbf7ee;color:#27231b}
+nav .links{color:inherit}
+@media(max-width:760px){nav .links{background:#fff;border:1px solid #c8a866}}
+/* green first screen */
+.hero{--gold:#d4b473;color:#f5f3ec;background:linear-gradient(90deg,#07160ff2 25%,#07160f99),url('hero.jpg') center/cover,radial-gradient(ellipse at 85% 15%,#a9854255,transparent 55%),linear-gradient(160deg,#173a2c,#07140f)}
+@media(max-width:760px){nav .links{background:#0b1f18}}
+/* white header bar */
+nav{--gold:#8f6d24;background:#fff;color:#27231b;box-shadow:0 0 0 100vmax #fff;clip-path:inset(0 -100vmax)}
+@media(max-width:760px){nav .links{background:#fff}}
+/* arched property cards */
+#properties{background:linear-gradient(#fff,#fbf7ee)}
+#list{gap:44px 30px}
+#list .card{position:relative;height:470px;padding:10px;background:#fff;border:1px solid #c8a866;border-radius:200px 200px 6px 6px;box-shadow:0 24px 50px #3b2e1022;transition:transform .35s}
+#list .card:hover{transform:translateY(-8px)}
+#list .pic{height:100%;border-radius:190px 190px 2px 2px}
+.info{position:absolute;inset:auto 10px 10px;padding:90px 22px 20px;color:#fff;text-align:center;background:linear-gradient(transparent,#07140ff2 55%)}
+.info small{color:#e6cf93;font-size:.85rem}.info h3{color:#fff;font-size:2rem;margin:2px 0 12px}
+.info div{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #c8a86699;padding-top:14px}
+.info a{border:1px solid #e6cf93;padding:7px 20px;font-size:.85rem}.info a:hover,.info a:focus-visible{background:#e6cf93;color:#10180f}
+/* wooden jharokha frame */
+#list .card{--w:#5a2a10;height:520px;padding:40px;border:8px solid var(--w);border-radius:3px;background:repeating-linear-gradient(45deg,transparent 0 7px,#8a4a1f 7px 10px),repeating-linear-gradient(-45deg,transparent 0 7px,#8a4a1f 7px 10px),#2a1207;box-shadow:inset 0 0 0 2px #b0733c,0 22px 30px #3b1e0a55}
+#list .card::before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(var(--w),var(--w)) 0 32px/100% 8px,linear-gradient(var(--w),var(--w)) 0 calc(100% - 32px)/100% 8px,linear-gradient(var(--w),var(--w)) 32px 0/8px 100%,linear-gradient(var(--w),var(--w)) calc(100% - 32px) 0/8px 100%;background-repeat:no-repeat}
+#list .pic{border-radius:0;clip-path:polygon(0 100%,0 22%,6% 21%,8% 16%,17% 15%,20% 10%,31% 9%,35% 5%,44% 4%,50% 0,56% 4%,65% 5%,69% 9%,80% 10%,83% 15%,92% 16%,94% 21%,100% 22%,100% 100%)}
+#list .info{inset:auto 40px 40px}
+/* property page */
+#detail{display:none}body.detail #detail{display:block}body.detail section:not(#detail),body.detail .intro{display:none}body.detail .hero{min-height:0}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:24px 0}.shots img,.shots div,.video{width:100%;aspect-ratio:4/3;object-fit:cover}.shots div,.nov{display:grid;place-items:center;background:#f4eddc;color:#6b655a;border:1px solid #c8a866}.video{aspect-ratio:16/9;border:0;max-width:800px;display:grid;margin-bottom:28px}
+/* premium property page */
+#detail{padding:0 0 100px}
+.pv-top{background:linear-gradient(140deg,#173a2c,#07140f);color:#f5f3ec;padding:56px 0 110px}
+.pv-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+#detail .pv-head h2{font-size:clamp(3rem,7vw,5.5rem);text-align:left;margin:28px 0 8px}#detail .pv-head h2::after{margin:18px 0 0}
+.pv-head p{margin-bottom:28px;font-size:1.15rem}
+.pv-arch{height:480px;background-size:cover;background-position:center;border-radius:260px 260px 4px 4px;border:1px solid #d4b473;outline:1px solid #d4b47366;outline-offset:12px}
+.pv-facts{position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));background:#fff;border:1px solid #c8a866;box-shadow:0 24px 50px #3b2e1022;margin:-55px 0 80px;padding:26px 10px;text-align:center;gap:18px}
+.pv-facts small{display:block;color:#8f6d24}.pv-facts b{font:600 1.6rem 'Cormorant Garamond',Georgia,serif}
+.pv-gal{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:210px;gap:12px;margin-bottom:80px}
+.pv-gal>:first-child{grid-row:span 2}
+.pv-gal>*{display:grid;place-items:center;background:#f4eddc center/cover;border:1px solid #c8a866;color:#6b655a;cursor:pointer}
+.pv-gal>div{cursor:default}
+#detail .video{max-width:none;width:100%;margin-bottom:80px;border:8px solid #5a2a10}
+.pv-two{display:grid;grid-template-columns:3fr 2fr;gap:48px}
+.pv-two aside{background:#fbf7ee;border-top:3px solid #c8a866;padding:30px}.pv-two p{margin-bottom:20px}
+#zoom{margin:auto;border:0;padding:0;background:none}#zoom img{display:block;max-width:92vw;max-height:88vh}#zoom::backdrop{background:#000d}
+@media(max-width:760px){.pv-head,.pv-two{grid-template-columns:1fr}.pv-arch{height:360px;margin:0 12px}.pv-gal{grid-template-columns:1fr 1fr;grid-auto-rows:140px}.pv-gal>:first-child{grid-column:span 2;grid-row:span 1}}
+/* slim phone header */
+@media(max-width:760px){
+nav{flex-wrap:nowrap;position:relative;z-index:20;padding:8px 4.35%;margin:0 -4.35%;gap:8px;box-shadow:none;clip-path:none}
+.brand{font-size:5.2vw;line-height:1.6;min-width:0}
+.menu{flex:none;border:0;padding:2px 6px}
+nav .links{position:absolute;top:100%;left:4.35%;right:4.35%;width:auto;box-shadow:0 16px 30px #0003}
+.wa{right:12px;padding:8px 14px;font-size:.85rem}
+}
+#properties h2{font-family:'Great Vibes',cursive;font-weight:400;font-size:clamp(3rem,7vw,4.5rem);color:var(--gold)}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+#about .about h3{font-size:2.2rem;margin-bottom:18px}
+#about .about p{font:400 1.05rem/1.8 Manrope,sans-serif;text-align:left;margin:0 0 18px}
+.about figure{position:relative;margin:0;aspect-ratio:4/3;border:1px solid #c8a866;outline:1px solid #c8a86666;outline-offset:10px}
+.about figure div{height:100%;display:grid;place-items:center;background:#fbf7ee;color:#6b655a}
+.about figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@media(max-width:760px){.about{grid-template-columns:1fr;gap:40px}.about figure{margin:0 10px}}
+#about .about figure{aspect-ratio:9/16;width:min(100%,420px);justify-self:center}
+</style>
+</head>
+<body>
+<header class="hero" id="home">
+<div class="wrap">
+<nav><a class="brand" href="#home">☀ Rajasthan Solar <span>and Properties</span></a>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="links" onclick="this.setAttribute('aria-expanded',document.getElementById('links').classList.toggle('open'))">☰</button>
+<div class="links" id="links" onclick="if(event.target.tagName==='A'){this.classList.remove('open');this.previousElementSibling.setAttribute('aria-expanded','false')}"><a href="#home">Home</a><a href="#about">About</a><a href="#properties">Properties</a><a href="#solar">Solar</a><a href="#why">Why us</a><a href="#contact">Contact</a></div>
+<a class="btn gold" href="#contact">Book site visit</a></nav>
+<div class="intro">
+<h1>Find your <em>perfect space</em>, power your future.</h1>
+<p>Plots, farm land and homes in Rajasthan, with rooftop solar from the same team.</p>
+<div class="row"><a class="btn gold" href="#properties">Explore properties</a><a class="btn" href="#solar">See solar plans</a><a class="btn" href="#contact">Contact us</a></div>
+</div></div></header>
+
+<section id="properties"><div class="wrap"><h2>Properties</h2><div class="grid" id="list"></div>
+<p style="color:var(--mute);margin-top:14px">Sample listings. Real photos, places and prices to be added.</p></div></section>
+
+<section class="solar" id="solar"><div class="wrap"><h2>Rooftop solar</h2><div class="cols">
+<div><h3>Homes</h3><p>Systems sized to your electricity bill, to cut what you pay each month.</p></div>
+<div><h3>Shops and factories</h3><p>Larger installations for daytime power use.</p></div>
+<div><h3>Subsidy and paperwork</h3><p>Help with eligibility checks, applications and net metering.</p></div></div></div></section>
+
+<section id="about"><div class="wrap"><h2>About us</h2><div class="about"><div>
+<h3>Property and solar, under one roof</h3>
+<p>Rajasthan Solar and Properties helps families, farmers and businesses in Beawar and nearby areas find the right property and power it with the sun.</p>
+<p>From residential plots and farm land to homes and rooftop solar, we guide you through each step: shortlisting, site visits, paperwork and installation planning.</p>
+<p>Our approach is simple: clear information, honest advice and support that continues after you decide.</p>
+<a class="btn gold" href="#contact">Talk to us</a></div>
+<figure><div>Office photo coming soon</div><img src="office.jpg" alt="Our office" onerror="this.remove()"></figure></div></div></section>
+
+<section id="why" style="padding-top:0"><div class="wrap"><h2>Why us</h2><div class="cols">
+<div><h3>Site visits first</h3><p>See the property before you decide.</p></div>
+<div><h3>Clear documents</h3><p>We walk you through title and approval papers.</p></div>
+<div><h3>One contact</h3><p>Property and solar handled together.</p></div></div></div></section>
+
+<section id="contact"><div class="wrap"><h2>Book a site visit</h2>
+<form id="f">
+<input id="n" placeholder="Your name" aria-label="Your name" required>
+<input id="p" type="tel" placeholder="Phone number" aria-label="Phone number" required>
+<select id="s" aria-label="Interested in"><option>Plot</option><option>Farm land</option><option>Home</option><option>Rooftop solar</option></select>
+<textarea id="m" rows="3" placeholder="Message" aria-label="Message"></textarea>
+<button class="btn gold">Send on WhatsApp</button>
+</form></div></section>
+<footer class="wrap">© 2026 Rajasthan Solar and Properties<br>Contact: Dipesh Sen, <a href="tel:+918949610894">+91 89496 10894</a></footer>
+<a class="wa" id="wa" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+// Put your WhatsApp number here, with country code and no +
+const PHONE = "918949610894";
+// name, place, price, details, photo URL (optional)
+const P = [
+["Green Acres","Beawar","₹— lakh","Residential plot",""],
+["Aravali View","Ajmer","₹— lakh","Farm land",""],
+["Sunrise Villa","Jaipur","₹— lakh","3 bed house",""],
+["Lake Residency","Udaipur","₹— lakh","2 bed flat",""],
+["Market Square","Beawar","₹— lakh","Commercial plot",""],
+["Desert Bloom","Jodhpur","₹— lakh","3 bed house",""]
+];
+const tones = ["#3d6b52,#0b1f18","#c9a15a,#4a3818","#9c7b62,#2b2018"];
+document.getElementById("list").innerHTML = P.map((x,i)=>`<article class="card"><div class="pic" style="background-image:${x[4]?`url('${x[4]}')`:`linear-gradient(170deg,${tones[i%3]})`}"></div><div class="info"><small>${x[3]} in ${x[1]}</small><h3>${x[0]}</h3><div><b>${x[2]}</b><a href="#${x[0].toLowerCase().replace(/ /g,'-')}">Enquire</a></div></div></article>`).join("");
+const link = t => `https://wa.me/${PHONE}?text=${encodeURIComponent(t)}`;
+wa.href = link("Hello, I have an enquiry.");
+f.onsubmit = e => { e.preventDefault(); window.open(link(`Name: ${n.value}\nPhone: ${p.value}\nInterested in: ${s.value}\n${m.value}`), "_blank"); };
+</script>
+<script>
+// Extra details per property. photos: file names; youtube: the video ID only.
+const DETAILS = {
+"Green Acres": {photos:[], youtube:"", about:""}
+};
+const box = document.createElement("section");
+box.id = "detail";
+document.querySelector("footer").before(box);
+function route(){
+  const h = location.hash.slice(1);
+  const x = P.find(p => p[0].toLowerCase().replace(/ /g,'-') === h);
+  document.body.classList.toggle("detail", !!x);
+  if(!x){ box.innerHTML = ""; document.getElementById(h)?.scrollIntoView(); return; }
+  const d = DETAILS[x[0]] || {};
+  const shots = d.photos?.length ? d.photos.map(s=>`<img src="${s}" alt="${x[0]}">`).join("") : "<div>Photo coming soon</div>".repeat(3);
+  const video = d.youtube ? `<iframe class="video" src="https://www.youtube.com/embed/${d.youtube}" title="${x[0]} video" allowfullscreen></iframe>` : '<div class="video nov">Video coming soon</div>';
+  const ask = link("I am interested in "+x[0]+", "+x[1]);
+  const i = P.indexOf(x), cover = d.photos?.[0] || x[4];
+  const bg = cover ? `url('${cover}')` : `linear-gradient(170deg,${tones[i%3]})`;
+  const gal = [0,1,2,3,4].map(k => d.photos?.[k] ? `<button type="button" aria-label="Enlarge photo ${k+1}" style="background-image:url('${d.photos[k]}')" onclick="zoom.firstElementChild.src='${d.photos[k]}';zoom.showModal()"></button>` : `<div>Photo coming soon</div>`).join("");
+  const facts = [["Type",x[3]],["Location",x[1]],["Size",d.size||"On request"],["Price",x[2]]].map(f=>`<div><small>${f[0]}</small><b>${f[1]}</b></div>`).join("");
+  box.innerHTML = `<div class="pv-top"><div class="wrap pv-head"><div><a href="#properties">\u2190 All properties</a><h2>${x[0]}</h2><p>${x[3]} in ${x[1]}</p><a class="btn gold" target="_blank" rel="noopener" href="${ask}">Ask on WhatsApp</a></div><div class="pv-arch" style="background-image:${bg}"></div></div></div>
+  <div class="wrap"><div class="pv-facts">${facts}</div><h2>Gallery</h2><div class="pv-gal">${gal}</div><h2>Take a look around</h2>${video}
+  <div class="pv-two"><div><h3>About this property</h3><p>${d.about || "Full details will be added soon."}</p></div><aside><h3>Visit in person</h3><p>Tell us a day that suits you and we will arrange a site visit.</p><a class="btn gold" target="_blank" rel="noopener" href="${ask}">Book site visit</a></aside></div></div>
+  <dialog id="zoom" onclick="this.close()"><img alt="${x[0]}"></dialog>`;
+  scrollTo(0,0);
+}
+addEventListener("hashchange", route);
+route();
+</script>
+</body>
+</html>
